@@ -57,7 +57,7 @@ void setup() {
 
   Serial.println();
   Serial.println("==========================================");
-  Serial.println("      W5500 ETHERNET FOUNDATION TEST      ");
+  Serial.println("      W5500 + ESP32 ETHERNET TEST        ");
   Serial.println("==========================================");
   Serial.println();
 
